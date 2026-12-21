@@ -1,4 +1,4 @@
-# placeholder-user / README.md
+# IKENNA IWUNZE
 
 ```
                             .--====::                            
@@ -28,20 +28,25 @@
    #@%@%@%@%%%@%%%%@%@%@%%%%.  *@@%%@:  *@%@%%@%%@%%%@%@%@%@%@%@@
 
 
-jane@github  --------------
-OS: ................. GitHub, Web
-Uptime: ............. 3 years, 4 months
-Host: ............... placeholder-user
-Role: ............... Placeholder Title
+# Hi, I'm IK
+ 
+I'm a self-taught data engineer based in Nigeria. I build data pipelines on AWS that take raw events and turn them into dashboards people can read.
+ 
+I'm looking for a junior data engineering role, and I take on consulting work in the Nigerian fintech and data space.
+ 
+## What I work with
+ 
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL |
+| Cloud | AWS: S3, Lambda, Athena, Glue, EventBridge, ECS Fargate, ECR |
+| Data | Kafka, Debezium, Apache Iceberg, Parquet, Redis, dbt, Snowflake |
+| Engineering | Docker, GitHub Actions, pytest, Streamlit |
 
-Languages.Programming: . TBD, TBD, TBD
-Languages.Human: ....... English
-Hobbies: ............... TBD, TBD
 
-Contact.Email: ......... jane.doe@example.com
-Contact.LinkedIn: ...... placeholder-user
 
-GitHub Stats
-Repos: .... 0   |   Stars: ...... 0
-Commits: .. 0   |   Followers: .. 0
+## Get in touch
+ 
+- Email: iwunzeikenna7@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ikennaiwunze
 ```
