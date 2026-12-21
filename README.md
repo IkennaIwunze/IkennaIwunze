@@ -27,12 +27,13 @@
    .%@%@%%%%%%%%%%@%%%%%@%@#   .%@%@*   :@%%@%%@%@%%@%%%@%@%@%@@%
    #@%@%@%@%%%@%%%%@%@%@%%%%.  *@@%%@:  *@%@%%@%%@%%%@%@%@%@%@%@@
 
+```
 
 # Hi, I'm IK
  
-I'm a self-taught data engineer based in Nigeria. I build data pipelines on AWS that take raw events and turn them into dashboards people can read.
+I'm a data engineer based in Nigeria. I build data pipelines on AWS that take raw events and turn them into dashboards people can read.
  
-I'm looking for a junior data engineering role, and I take on consulting work in the Nigerian fintech and data space.
+I'm looking for a junior data engineering role.
  
 ## What I work with
  
@@ -49,4 +50,4 @@ I'm looking for a junior data engineering role, and I take on consulting work in
  
 - Email: iwunzeikenna7@gmail.com
 - LinkedIn: https://www.linkedin.com/in/ikennaiwunze
-```
+
